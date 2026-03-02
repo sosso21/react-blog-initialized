@@ -55,7 +55,7 @@ export function LanguageSelector() {
 
           return (
             <SelectItem key={code} value={code}>
-              {name} - {previewPath}
+              {name}
             </SelectItem>
           );
         })}
